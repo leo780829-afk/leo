@@ -1,5 +1,5 @@
 {
- "asOf": "12/10 16:20（台北時間）",
+ "asOf": "12/10 18:15（台北時間）",
  "employees": [
   {
    "id": "meimei",
@@ -8,9 +8,9 @@
    "dept": "管理部",
    "light": "working",
    "state": "巡檢中",
-   "title": "16:20 巡檢",
+   "title": "18:15 巡檢",
    "sub": "資料抓取持續更新；無需 Leo 決定",
-   "screen": "16:20 巡檢（11/26）：近 2 小時 tw-stock 等目錄有 17 個檔案更新（其中 out_*、tianrui、ip-plan 共 0 個）；未確認各 BOT 最新回報；無卡住跡象、無需 Leo 決定。",
+   "screen": "18:15 巡檢（11/26）：近 2 小時 tw-stock 等目錄有 51199 個檔案更新（其中 out_*、tianrui、ip-plan 共 262 個）；未確認各 BOT 最新回報；無卡住跡象、無需 Leo 決定。",
    "lines": [
     "書妍重算覆蓋中",
     "Leo決定補填",
@@ -18,15 +18,15 @@
     "補填規格已交書妍"
    ],
    "basis": "tpex fetch_log 11:40／2026-04-13／進程在跑；cov_rerun_20261110_backfill_v1 11:38；journal 11:05",
-   "updated": "12/09 14:03",
+   "updated": "12/10 17:27",
    "verified": true,
    "evidence": [
-    "11/9 盤前報告（report_1109.md）· 12/09 14:01",
-    "中午前方向說明（NOTE_morning_horizon_2026-11-06.md）· 12/09 14:01",
-    "上櫃融資最新（mg_20251008.json）· 12/09 14:01",
-    "上市融資最新（mg_20180425.json）· 12/09 14:02",
-    "一分K缺漏清單（missing.txt）· 12/09 14:02",
-    "潛水Reel v2（leo_dive_reel_v2.mp4）· 12/09 14:03"
+    "11/9 盤前報告（report_1109.md）· 12/10 17:23",
+    "中午前方向說明（NOTE_morning_horizon_2026-11-06.md）· 12/10 17:22",
+    "上櫃融資最新（mg_20251008.json）· 12/10 17:22",
+    "上市融資最新（mg_20180425.json）· 12/10 17:25",
+    "一分K缺漏清單（missing.txt）· 12/10 17:26",
+    "潛水Reel v2（leo_dive_reel_v2.mp4）· 12/10 17:27"
    ]
   },
   {
@@ -46,13 +46,13 @@
     "加科表單已撤回"
    ],
    "basis": "/workspace/tianrui 檔案時間與內容",
-   "updated": "12/09 14:01",
+   "updated": "12/10 17:25",
    "verified": true,
    "note": "自 10/30 後 tianrui 無新檔；只追進度",
    "evidence": [
-    "Leo 決定紀錄（Leo決定紀錄_2026-10-29.md）· 12/09 14:01",
-    "在籍差異調查（在籍差異調查.md）· 12/09 14:01",
-    "選科加科表單（已撤回）（選科表單_加科方案_已撤回.md）· 12/09 14:00"
+    "Leo 決定紀錄（Leo決定紀錄_2026-10-29.md）· 12/10 17:24",
+    "在籍差異調查（在籍差異調查.md）· 12/10 17:23",
+    "選科加科表單（已撤回）（選科表單_加科方案_已撤回.md）· 12/10 17:25"
    ]
   },
   {
@@ -72,11 +72,11 @@
     "未下單"
    ],
    "basis": "specs/value_review_weekly_2026-11-01.md",
-   "updated": "12/09 14:02",
+   "updated": "12/10 17:25",
    "verified": true,
    "evidence": [
-    "下週價值複核（value_review_weekly_2026-11-01.md）· 12/09 14:02",
-    "價值新方向提案（value_new_direction_proposal_2026-11-01.md）· 12/09 14:02"
+    "下週價值複核（value_review_weekly_2026-11-01.md）· 12/10 17:25",
+    "價值新方向提案（value_new_direction_proposal_2026-11-01.md）· 12/10 17:25"
    ]
   },
   {
@@ -96,13 +96,13 @@
     "FinMind未動"
    ],
    "basis": "daily_hist tpex fetch_log 01:54／2013-05-22／進程在跑／twse BLOCKED／FinMind 停",
-   "updated": "12/10 08:32",
+   "updated": "12/10 17:26",
    "verified": true,
    "evidence": [
-    "上櫃融資最新（mg_20250402.json）· 12/09 14:02",
-    "上市融資最新（mg_20180425.json）· 12/09 14:02",
-    "庫藏股 fetch_log（fetch_log.csv）· 12/10 08:32",
-    "D2 IS 探索報告（d2_is_explore_report_2026-11-01.md）· 12/09 14:01"
+    "上櫃融資最新（mg_20250402.json）· 12/10 17:25",
+    "上市融資最新（mg_20180425.json）· 12/10 17:25",
+    "庫藏股 fetch_log（fetch_log.csv）· 12/10 17:26",
+    "D2 IS 探索報告（d2_is_explore_report_2026-11-01.md）· 12/10 17:22"
    ]
   },
   {
@@ -122,13 +122,13 @@
     "等覆蓋過閘"
    ],
    "basis": "07:51 journal；missing 87；VOID；NOTE；07:32 Plan A batch3",
-   "updated": "12/09 14:02",
+   "updated": "12/10 17:26",
    "verified": true,
    "evidence": [
-    "日K跳空IS結果（is_result.md）· 12/09 14:01",
-    "缺漏清單（missing.txt）· 12/09 14:02",
-    "授權作廢標記（RUN_AUTHORIZATION.VOID_20261102.json）· 12/09 14:01",
-    "中午前方向說明（NOTE_morning_horizon_2026-11-06.md）· 12/09 14:01"
+    "日K跳空IS結果（is_result.md）· 12/10 17:26",
+    "缺漏清單（missing.txt）· 12/10 17:26",
+    "授權作廢標記（RUN_AUTHORIZATION.VOID_20261102.json）· 12/10 17:24",
+    "中午前方向說明（NOTE_morning_horizon_2026-11-06.md）· 12/10 17:22"
    ]
   },
   {
@@ -148,12 +148,12 @@
     "覆蓋閘仍未過"
    ],
    "basis": "report_1109.md 23:29；summary.json；missing.txt 87；real_orders.csv",
-   "updated": "12/09 14:02",
+   "updated": "12/10 17:25",
    "verified": true,
    "evidence": [
-    "11/9 盤前報告（report_1109.md）· 12/09 14:01",
-    "實單檔（real_orders.csv）· 12/09 14:02",
-    "驗證框架 v1（overfit_validation_framework_v1.md）· 12/09 14:01"
+    "11/9 盤前報告（report_1109.md）· 12/10 17:23",
+    "實單檔（real_orders.csv）· 12/10 17:25",
+    "驗證框架 v1（overfit_validation_framework_v1.md）· 12/10 17:23"
    ]
   },
   {
@@ -173,10 +173,10 @@
     "貼文暫停(Leo)"
    ],
    "basis": "ip-plan 檔案時間與草稿內容",
-   "updated": "12/09 14:00",
+   "updated": "12/10 17:24",
    "verified": true,
    "evidence": [
-    "羽球 Reels 文案草稿（reels_badminton_drafts.md）· 12/09 14:00"
+    "羽球 Reels 文案草稿（reels_badminton_drafts.md）· 12/10 17:24"
    ]
   },
   {
@@ -196,13 +196,13 @@
     "等Leo審核"
    ],
    "basis": "badminton/nov7 18:07–18:08 檔案；連續性稽核結論維持 v2、未上傳",
-   "updated": "12/09 14:03",
+   "updated": "12/10 17:27",
    "verified": true,
    "evidence": [
-    "潛水Reel v2（leo_dive_reel_v2.mp4）· 12/09 14:03",
-    "連續性稽核結論（continuity_findings.md）· 12/09 14:02",
-    "v2 剪輯說明（edit_notes_v2.md）· 12/09 14:02",
-    "羽球候選片段清單（shortlist.md）· 12/09 14:02"
+    "潛水Reel v2（leo_dive_reel_v2.mp4）· 12/10 17:27",
+    "連續性稽核結論（continuity_findings.md）· 12/10 17:25",
+    "v2 剪輯說明（edit_notes_v2.md）· 12/10 17:25",
+    "羽球候選片段清單（shortlist.md）· 12/10 17:25"
    ]
   },
   {
@@ -222,12 +222,12 @@
     "等Leo審再做下章"
    ],
    "basis": "out_3a1、out_3a2 檔案時間與審查紀錄",
-   "updated": "12/09 14:02",
+   "updated": "12/10 17:25",
    "verified": true,
    "evidence": [
-    "逐節檢查表（檢查表_題目邏輯_教學順序_由淺入深.md）· 12/09 14:01",
-    "第1章 學生版 PDF（1_【優化版】國三上第1章_相似形_學生版.pdf）· 12/09 14:00",
-    "第2章 學生版 PDF（2_【優化版】國三上第2章_圓_學生版.pdf）· 12/09 14:02"
+    "逐節檢查表（檢查表_題目邏輯_教學順序_由淺入深.md）· 12/10 17:22",
+    "第1章 學生版 PDF（1_【優化版】國三上第1章_相似形_學生版.pdf）· 12/10 17:24",
+    "第2章 學生版 PDF（2_【優化版】國三上第2章_圓_學生版.pdf）· 12/10 17:25"
    ]
   }
  ],
@@ -1006,7 +1006,7 @@
    "from": "researcher",
    "to": "four",
    "item": "低週轉提案 v5 複審結論",
-   "at": "12/09 14:01",
+   "at": "12/10 17:22",
    "state": "sent",
    "note": "書妍複審完成，已無規則缺口"
   },
@@ -1014,7 +1014,7 @@
    "from": "ip",
    "to": "badminton",
    "item": "羽球 Reels 文案草稿",
-   "at": "12/09 14:00",
+   "at": "12/10 17:24",
    "state": "sent",
    "note": "給品安剪輯用的文案"
   }
