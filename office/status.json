@@ -84,18 +84,18 @@
    "name": "以恆",
    "role": "波段研究員",
    "dept": "投資研究部",
-   "light": "working",
-   "state": "上櫃續抓",
-   "title": "上櫃日行情續抓",
-   "sub": "日行情已到2013-08-27；進程在跑",
-   "screen": "12:20 巡檢：fetch_hist.py tpex（PID 19417）仍在跑；上櫃日行情 fetch_log 最末 12:19 opx_20130827 HTTP 200 ok，持續前進，無卡住。上市維持不重開（2018-04-25 BLOCKED）。FinMind 補資料維持中止，額度重置前勿重開、勿付費。未派新研究。",
+   "light": "unknown",
+   "state": "未確認",
+   "title": "日行情抓取未確認",
+   "sub": "未見抓取進程；狀態未確認",
+   "screen": "20:23 巡檢（12/22）：沒有以恆的新回報。box 上沒有 fetch_hist 或融資抓取進程在跑；上櫃日行情 fetch_log（daily_hist_20261101/tpex）最後一列是 2026-11-20 06:05 的 opx_20160928，檔案修改時間 12/10 17:25。先前畫面寫的「進程在跑」目前查不到證據，是否已完成或已停止：未確認。庫藏股公告例行抓取 12/22 08:29 有紀錄（TWSE、TPEX 皆 HTTP 200）。未派新研究。",
    "lines": [
-    "日行情到13/08/27",
-    "進程在跑中",
-    "上市停BLOCKED",
-    "FinMind未動"
+    "未見抓取進程",
+    "進度未確認",
+    "庫藏股08:29已抓",
+    "未派新研究"
    ],
-   "basis": "daily_hist tpex fetch_log 01:54／2013-05-22／進程在跑／twse BLOCKED／FinMind 停",
+   "basis": "ps 20:2x 無抓取進程；daily_hist tpex fetch_log 最後 11/20 06:05；庫藏股 fetch_log 12/22 08:29",
    "updated": "12/22 08:29",
    "verified": true,
    "evidence": [
